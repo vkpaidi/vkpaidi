@@ -5,7 +5,7 @@
 
   ### 🔬 Research
   - X-ray absorption & emission spectroscopy (XAS, XES, RIXS)
-  - Electron spectroscopies
+  - Electron spectroscopy (EELS)
   - Spectral simulations with **FDMNES** and **FEFF**
   - Synchrotron experience: APS (User), Pohang Accelerator Laboratory-BL8C (Staff), ESRF-ID26 (Staff)
 
