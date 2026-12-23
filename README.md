@@ -7,7 +7,7 @@
   - X-ray absorption & emission spectroscopy (XAS, XES, RIXS)
   - Electron spectroscopies
   - Spectral simulations with **FDMNES** and **FEFF**
-  - Synchrotron experience: APS (User), Pohang Accelerator Laboratory (8C), ESRF (ID26)
+  - Synchrotron experience: APS (User), Pohang Accelerator Laboratory-BL8C (Staff), ESRF-ID26 (Staff)
 
   ### 🛠 Tools
   Python · Larch · FDMNES · NumPy/SciPy · Matplotlib · Jupyter
