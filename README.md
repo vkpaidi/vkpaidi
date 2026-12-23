@@ -1,7 +1,7 @@
 # Hi, I'm Vinod K Paidi 👋
 
   Postdoctoral researcher at the **MATEIS Laboratory, CNRS Lyon - France**, working on
-  X-ray absorption/emission and electron spectroscopies for materials physics/science.
+  X-ray absorption/emission and electron spectroscopies for materials physics/chemistry.
 
   ### 🔬 Research
   - X-ray absorption & emission spectroscopy (XAS, XES, RIXS)
