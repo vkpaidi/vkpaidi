@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Vinod K Paidi 👋
 
-<!--
-**vkpaidi/vkpaidi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  Postdoctoral researcher at the **MATEIS Laboratory, CNRS Lyon - France**, working on
+  X-ray absorption/emission and electron spectroscopies for materials physics/science.
 
-Here are some ideas to get you started:
+  ### 🔬 Research
+  - X-ray absorption & emission spectroscopy (XAS, XES, RIXS)
+  - Electron spectroscopies
+  - Spectral simulations with **FDMNES** and **FEFF**
+  - Synchrotron experience: APS (User), Pohang Accelerator Laboratory (8C), ESRF (ID26)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  ### 🛠 Tools
+  Python · Larch · FDMNES · NumPy/SciPy · Matplotlib · Jupyter
+
+  ### 🌱 Currently
+  - Learning open-source development
+  - Getting started contributing to [Larch](https://github.com/xraypy/xraylarch),
+    a Python toolkit for X-ray spectroscopy analysis
+
+  ### 📫 Find me
+  [ORCID](https://orcid.org/0000-0002-1085-4988)·
+  [Google Scholar](https://scholar.google.ca/citations?hl=en&user=0BS6L1kAAAAJ&view_op=list_works&sortby=pubdate)·
+  [LinkedIn](https://www.linkedin.com/in/vinod-k-paidi-419ba1164)
