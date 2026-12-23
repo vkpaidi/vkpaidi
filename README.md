@@ -20,4 +20,5 @@
   ### 📫 Find me
   [ORCID](https://orcid.org/0000-0002-1085-4988)·
   [Google Scholar](https://scholar.google.com/citations?user=0BS6L1kAAAAJ)·
-  [LinkedIn](https://www.linkedin.com/in/vinod-k-paidi-419ba1164)
+  [LinkedIn](https://www.linkedin.com/in/vinod-k-paidi-419ba1164).
+  [Web](https://sites.google.com/view/dr-paidi/about).
