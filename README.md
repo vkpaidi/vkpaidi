@@ -19,5 +19,5 @@
 
   ### 📫 Find me
   [ORCID](https://orcid.org/0000-0002-1085-4988)·
-  [Google Scholar](https://scholar.google.ca/citations?hl=en&user=0BS6L1kAAAAJ&view_op=list_works&sortby=pubdate)·
+  [Google Scholar](https://scholar.google.com/citations?user=0BS6L1kAAAAJ)·
   [LinkedIn](https://www.linkedin.com/in/vinod-k-paidi-419ba1164)
